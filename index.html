@@ -75,28 +75,29 @@
       <a href="mailto:periketilabs.zerodrip@outlook.com">periketilabs.zerodrip@outlook.com</a>
     </p>
 
-    <h2>1. 100% Offline, On-Device Architecture</h2>
+    <h2>1. 100% Offline, On-Device Anti-Drip Architecture</h2>
     <p>
-      ZeroDrip is a local-first personal expense tracking application designed so your financial
-      records never leave your device. ZeroDrip does <strong>not</strong> request Android's
-      <code>INTERNET</code> permission, does <strong>not</strong> connect to any remote server,
-      does <strong>not</strong> require user accounts, and does <strong>not</strong> include any
-      third-party advertising, analytics, telemetry, or crash-reporting SDKs.
+      ZeroDrip is a local-first spend-awareness and money-leakage ("anti-drip") utility designed to
+      help you spot recurring charges, micro-spends, and unexpected fees while keeping your
+      financial records strictly on your device. ZeroDrip does <strong>not</strong> request
+      Android's <code>INTERNET</code> permission, does <strong>not</strong> connect to any remote
+      server, does <strong>not</strong> require user accounts, and does <strong>not</strong>
+      include any third-party advertising, analytics, telemetry, or crash-reporting SDKs.
     </p>
 
     <h2>2. Data Processed Locally on Your Device</h2>
     <p>
-      ZeroDrip accesses and processes the following information strictly on your device to provide
-      its core expense-tracking features:
+      ZeroDrip accesses and processes the following information strictly on your device to power
+      its money-leakage detection and spend-tracking features:
     </p>
     <ul>
       <li>
         <strong>Financial Alert Notifications (Optional Notification Access):</strong> If you
         explicitly enable Android Notification Access, ZeroDrip reads incoming bank, card, and
         optional UPI app notifications on-device to extract transaction details (amount,
-        merchant/payee name, masked account or card suffix, reference number, and timestamp).
-        ZeroDrip does <strong>not</strong> request <code>READ_SMS</code> permission and never reads
-        your SMS inbox or personal messages.
+        merchant/payee name, masked account or card suffix, reference number, and timestamp) and
+        surface potential spending drips locally. ZeroDrip does <strong>not</strong> request
+        <code>READ_SMS</code> permission and never reads your SMS inbox or personal messages.
       </li>
       <li>
         <strong>User-Entered Data:</strong> Manual expenses, categories, merchant rules, custom
@@ -105,7 +106,7 @@
       </li>
       <li>
         <strong>Notifications Permission (<code>POST_NOTIFICATIONS</code>):</strong> Used solely to
-        display local alerts on your device (such as unrecognized charge or recurring-spend
+        display local alerts on your device (such as unrecognized charge, fee, or recurring-drip
         reminders).
       </li>
     </ul>
@@ -162,8 +163,9 @@
     </p>
 
     <footer>
-      ZeroDrip is an offline personal expense-tracking utility by PeriketiLabs. It does not connect
-      to bank accounts, initiate payments, or provide financial advice.
+      ZeroDrip is an offline personal spend-awareness and money-leakage tracking utility by
+      PeriketiLabs. It does not connect to bank accounts, initiate or cancel payments, or provide
+      financial advice.
     </footer>
   </main>
 </body>
